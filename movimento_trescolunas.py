@@ -90,7 +90,7 @@ def decriptografar_dados():
 
 def trocar_senhas():
     dados = decriptografar_dados()
-    print("dados ",dados)
+    print("dados ",dados) 
 
 def confirmar():
     salvar_dados(nmAdmin_entry.get(), pwdAdmin_entry.get(), nmGerente_entry.get(), pwdGerente_entry.get())
